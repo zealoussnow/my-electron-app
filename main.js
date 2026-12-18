@@ -1,4 +1,7 @@
-require('update-electron-app')
+// FIXME
+// require('update-electron-app')()
+const { updateElectronApp } = require('update-electron-app')
+updateElectronApp()
 
 // const { app, BrowserWindow } = require('electron')
 
