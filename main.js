@@ -1,4 +1,7 @@
-require('update-electron-app')
+// FIXME
+// require('update-electron-app')()
+const { updateElectronApp } = require('update-electron-app')
+updateElectronApp()
 
 // const { app, BrowserWindow } = require('electron')
 
@@ -23,6 +26,10 @@ const createWindow = () => {
 
     win.loadFile('index.html')
 }
+
+ipcMain.handle('get-app-version', () => {
+    return app.getVersion()
+})
 
 app.whenReady().then(() => {
     ipcMain.handle('ping', () => 'pong')
