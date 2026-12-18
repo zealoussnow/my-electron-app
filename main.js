@@ -1,3 +1,5 @@
+require('update-electron-app')()
+
 // const { app, BrowserWindow } = require('electron')
 
 // https://www.electronjs.org/zh/docs/latest/tutorial/tutorial-first-app
