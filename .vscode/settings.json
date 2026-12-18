@@ -1,0 +1,14 @@
+{
+    "workbench.colorCustomizations": {
+        "editorWhitespace.foreground": "#aa5454",
+        "editorIndentGuide.background1": "#383836",
+        "editorIndentGuide.activeBackground1": "#68254c",
+        "[Eva Dark Bold]": {
+            "tab.activeBackground": "#295934d4",
+            "tab.hoverBackground": "#ff00006f"
+        },
+        "activityBar.background": "#222075",
+        "titleBar.activeBackground": "#302DA4",
+        "titleBar.activeForeground": "#FCFCFE"
+    }
+}
