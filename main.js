@@ -3,7 +3,7 @@
 // https://www.electronjs.org/zh/docs/latest/tutorial/tutorial-first-app
 // 带类型的导入别名
 // 为了在编写 TypeScript 代码时进行更好的类型检查，您可以选择从electron / main导入主进程模块。
-const { app, BrowserWindow } = require('electron/main')
+const { app, BrowserWindow, ipcMain } = require('electron/main')
 
 console.log('[console log] Hello from Electron 👋')
 
@@ -23,14 +23,15 @@ const createWindow = () => {
 }
 
 app.whenReady().then(() => {
+    ipcMain.handle('ping', () => 'pong')
     createWindow()
 
     // https://www.electronjs.org/zh/docs/latest/tutorial/tutorial-first-app#open-a-window-if-none-are-open-macos
-    app.on('activate', () => {
-        if (BrowserWindow.getAllWindows().length === 0) {
-            createWindow()
-        }
-    })
+    // app.on('activate', () => {
+    //     if (BrowserWindow.getAllWindows().length === 0) {
+    //         createWindow()
+    //     }
+    // })
 })
 
 console.log('[console log] Platform: ' + process.platform)
