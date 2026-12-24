@@ -33,7 +33,11 @@ npm run start
 
 [更新应用程序](https://www.electronjs.org/zh/docs/latest/tutorial/updates)
 
+[Content Security Policy](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/CSP)
+
 [一小时快速上手Electron，前端Electron开发教程](https://www.bilibili.com/video/BV1sE421N7M5/)
+
+[CSDN - 一小时快速上手Electron](https://blog.csdn.net/qq_33650655/article/details/140364298)
 
 ### Other Resource
 

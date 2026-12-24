@@ -3,8 +3,8 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
-  <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+  <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
   <title>Hello from Electron renderer!</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +13,7 @@
   <h1>Hello from Electron renderer!</h1>
   <p>👋</p>
   <p id="version-info"></p>
-  <p>Current App Version:  v<span id="app-version">--</span></p>
+  <p style="font-weight: bold;">Current App Version:  v<span id="app-version">--</span></p>
 
   <script>
     // 加上Content-Security-Policy后，console.log会报错，提示被阻止了
