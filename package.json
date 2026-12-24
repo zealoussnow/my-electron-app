@@ -4,7 +4,7 @@
   "description": "My first electron app",
   "license": "MIT",
   "author": "Leo Zhang",
-  "main": "main.js",
+  "main": "main/main.js",
   "scripts": {
     "start": "electron-forge start",
     "test": "echo \"Error: no test specified\" && exit 1",

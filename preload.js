@@ -1,3 +1,5 @@
+console.log('[Preload Script] Hello from Preload Script 🚀');
+
 const { contextBridge, ipcRenderer } = require('electron')
 
 contextBridge.exposeInMainWorld('versions', {

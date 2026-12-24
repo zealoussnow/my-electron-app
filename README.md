@@ -23,6 +23,8 @@ npm run start
 
 ## Reference
 
+[流程模型](https://www.electronjs.org/zh/docs/latest/tutorial/process-model)
+
 [发布和更新](https://www.electronjs.org/zh/docs/latest/tutorial/tutorial-publishing-updating)
 
 [应用程序打包](https://www.electronjs.org/zh/docs/latest/tutorial/application-distribution)
